@@ -25,13 +25,13 @@
 body.dark-theme {
   /* --- HeroUI Dark Pro --- */
   --heroui-bg: #000000;
-  --heroui-content1: #18181B;
-  --heroui-content2: #27272A;
+  --heroui-content1: #1F1F23; /* Slightly lighter for better contrast */
+  --heroui-content2: #2B2B30; /* Slightly lighter for hover states */
   --heroui-text-primary: #ECEDEE;
   --heroui-text-secondary: #A1A1AA;
-  --heroui-border: rgba(255, 255, 255, 0.1);
-  --heroui-glass-bg: rgba(24, 24, 27, 0.6);
-  --heroui-glass-border: rgba(255, 255, 255, 0.08);
+  --heroui-border: rgba(255, 255, 255, 0.12);
+  --heroui-glass-bg: rgba(24, 24, 27, 0.7);
+  --heroui-glass-border: rgba(255, 255, 255, 0.1);
 
   /* --- Professional Mesh Gradient (Smooth Transition Fix) --- */
   --bg-gradient: 
